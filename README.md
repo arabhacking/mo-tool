@@ -160,10 +160,10 @@ chmod +x mo.sh
 |-----------------|-----------------------------------|
 | Developer       | Mahmoud Osman                     |
 | Role            | Security Researcher & Developer   |
-| WhatsApp        | [+201032811141](https://wa.me/201032811141)                     |
-| Email           | admin@arab-hacking.com            |
+| WhatsApp        | [+994401066666](https://wa.me/994401066666)                     |
+| Email           | mosmanhack@gmail.com           |
 | YouTube         | [@arabhacking](https://youtube.com/@arabhacking)                      |
-| Website         | www.arab-hacking.com                  |
+| Website         | www.wormogpt.com                  |
 | Telegram        | [@arabhackiing](https://t.me/arabhackiing)                     |
 
 ---
